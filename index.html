@@ -65,6 +65,31 @@ a.card{color:inherit;text-decoration:none;font-weight:400;transition:background 
 .app{display:block;width:100%;text-align:center;font-size:12.500px;line-height:1.2;text-decoration:none;color:#fff}
 .app svg,.app>img{width:50px;height:50px;margin:0 auto 4px;border-radius:15px;transition:transform .15s}
 .app:hover>*{transform:scale(1.08)}.app:active>*,.app.hit>*{transform:scale(.84)}
+/* the four game icons move, so visitors notice the games */
+.app [class^=g-]{transform-box:fill-box;transform-origin:center}
+.app .g-road{stroke-dasharray:9 7;animation:g-road .55s linear infinite}
+.app .g-tree{animation:g-tree 1.1s linear infinite}
+.app .g-car{animation:g-car 2.2s ease-in-out infinite}
+.app .g-d1,.app .g-d2{animation:g-drop 2.4s cubic-bezier(.5,0,.7,1) infinite}.app .g-d2{animation-delay:.45s}
+.app .g-cart{animation:g-cart 2.4s ease-in-out infinite}
+.app .g-w{animation:g-spin 1.6s linear infinite}
+.app .g-face{animation:g-face 1.8s ease-in-out infinite}
+.app .g-slap{transform-origin:50% 100%;animation:g-slap 1.8s ease-in-out infinite}
+.app .g-boom{animation:g-boom 1.5s ease-out infinite}
+.app .g-core{animation:g-core 1.5s ease-out infinite}
+.app .g-spark circle{transform-box:fill-box;animation:g-fly 1.5s ease-out infinite}
+.app .g-spark circle:nth-child(1){--x:0px;--y:-15px}.app .g-spark circle:nth-child(2){--x:14px;--y:8px}.app .g-spark circle:nth-child(3){--x:-14px;--y:8px}
+@keyframes g-road{to{stroke-dashoffset:-16}}
+@keyframes g-tree{from{transform:translateY(-9px)}to{transform:translateY(54px)}}
+@keyframes g-car{0%,100%{transform:translateX(-5px) rotate(-3deg)}50%{transform:translateX(5px) rotate(3deg)}}
+@keyframes g-drop{0%{transform:translateY(-24px)}25%,88%{transform:none;opacity:1}96%,100%{transform:none;opacity:0}}
+@keyframes g-cart{0%,22%,42%,100%{transform:none}27%,47%{transform:translateY(2px)}}
+@keyframes g-spin{to{transform:rotate(360deg)}}
+@keyframes g-face{0%,50%,80%,100%{transform:none}58%{transform:translateX(-3px) rotate(-7deg)}68%{transform:translateX(1px) rotate(3deg)}}
+@keyframes g-slap{0%,30%,80%,100%{transform:rotate(12deg)}42%{transform:rotate(26deg)}54%{transform:rotate(-34deg)}}
+@keyframes g-boom{0%{transform:scale(.55) rotate(-14deg)}22%{transform:scale(1.12) rotate(4deg)}45%,85%{transform:none}100%{transform:scale(.55) rotate(-14deg)}}
+@keyframes g-core{0%,100%{transform:scale(.6)}22%{transform:scale(1.5)}50%,85%{transform:none}}
+@keyframes g-fly{0%,12%{transform:none;opacity:0}18%{opacity:1}55%,100%{transform:translate(var(--x),var(--y));opacity:0}}
 .dock{position:absolute;left:12px;right:12px;bottom:50px;padding:11px 6px 9px;border-radius:24px;background:rgba(255,255,255,.18)}
 /* a finger shows that the phone works, until the visitor taps */
 .finger{position:absolute;z-index:5;left:0;top:0;width:58px;pointer-events:none;transition:transform .7s cubic-bezier(.4,0,.2,1);filter:drop-shadow(0 4px 5px rgba(20,0,30,.45))}
@@ -356,10 +381,10 @@ var A=[
  {n:'Express',r:'express-android-work',t:'Adobe Express',i:'<img src="images/icon-poster-design.svg" alt="" width="50" height="50">',pic:'images/poster-design.svg',d:'Posters and posts, made fast. I work on core Android features.',s:'Kotlin, Compose, MVVM',l:P+'com.adobe.spark.post',b:'Open on Google Play'},
  {n:'Amala',r:'amala-earth-app',t:'Amala Earth',pic:'images/amala-earth.svg',i:'<img src="images/logo-amala-earth.png" alt="" width="50" height="50">',d:'Shopping for sustainable fashion, decor and food.',s:'Flutter, Shopify, Firebase',l:P+'com.amala.earth',b:'Open on Google Play'},
  {n:'Desi Bills',t:'Desi Bills',pic:'images/desi-bills.svg',i:'<img src="images/icon-desi-bills.png" alt="" width="50" height="50">',d:'Bills in the desi format, made for older people that new apps usually forget.',s:'My own project',l:H+'DesiBillsApp',b:'See the code'},
- {n:'Highway',t:'Highway Raja',i:ic('#1f8a8c','<path fill="#2d2b38" d="M18 0h16l12 52H6z"/><path fill="#ffc53a" d="M25 4h2l1 10h-4zM24 20h4l1 12h-6zM23 38h6l1 12h-8z"/>'),pic:G+'highway.gif',d:'Race from Jaipur to Delhi. 5 cities, 10 levels, 5 cars.',g:'highway'},
- {n:'Kabadi',t:'Kabadi Raja',i:ic('#4a2378','<path fill="#ffc53a" d="M8 20h30l-3 15H13z"/><circle cx="17" cy="40" r="4" fill="#fff"/><circle cx="32" cy="40" r="4" fill="#fff"/><path stroke="#fff" stroke-width="3" d="M37 20l7-9" fill="none"/><path fill="#7fd0d8" d="M14 11h9v9h-9z"/><path fill="#ff8a5c" d="M25 14h8v6h-8z"/>'),pic:G+'kabadi.gif',d:'Buy scrap, sell it to factories, grow from a jhola to a truck.',g:'kabadi'},
- {n:'Mummy',t:'Mummy Aa Gayi!',i:ic('#7d1044','<circle cx="26" cy="27" r="14" fill="#c98a5a"/><path fill="#1b1424" d="M11 26q0-18 15-18t15 18q-7-9-15-9t-15 9z"/><circle cx="26" cy="19" r="2.500" fill="#ff3b3b"/><path stroke="#1b1424" stroke-width="2.500" d="M17 24l6 3M35 24l-6 3M21 35q5-4 10 0" fill="none"/>'),pic:G+'mummy.gif',d:'Watch reels in secret. Hide the phone before Mummy opens the door.',g:'mummy'},
- {n:'Dhaayn',t:'Dhaayn Dhaayn!',i:ic('#e8542f','<path fill="#ffc53a" d="M26 5l5 12 13-5-6 12 10 7-13 2 1 14-10-9-10 9 1-14-13-2 10-7-6-12 13 5z"/><circle cx="26" cy="26" r="5" fill="#fff"/>'),pic:G+'dhaayn.gif',d:'A filmy gun fight. 5 levels, 5 bosses, one chaiwala to save.',g:'dhaayn'},
+ {n:'Highway',t:'Highway Raja',i:ic('#1f8a8c','<path fill="#2d2b38" d="M18 0h16l12 52H6z"/><path class="g-road" stroke="#ffc53a" stroke-width="3" d="M26-14v80"/><path class="g-tree" fill="#ffc53a" d="M4 0h4v7H4zM44 0h4v7h-4z"/><g class="g-car"><path fill="#120b22" d="M17 42h5v6h-5zM30 42h5v6h-5z"/><path fill="#d81e5b" d="M19 29q1-3 4-3h6q3 0 4 3l1 5q2 1 2 3v7H16v-7q0-2 2-3z"/><path fill="#bfe9ee" d="M21 30h10l1 4H20z"/><path fill="#ffc53a" d="M17 38h4v3h-4zM31 38h4v3h-4z"/></g>'),pic:G+'highway.gif',d:'Race from Jaipur to Delhi. 5 cities, 10 levels, 5 cars.',g:'highway'},
+ {n:'Kabadi',t:'Kabadi Raja',i:ic('#4a2378','<path class="g-d1" fill="#7fd0d8" d="M14 11h9v9h-9z"/><path class="g-d2" fill="#ff8a5c" d="M25 13h8v7h-8z"/><g class="g-cart"><path fill="#ffc53a" d="M8 20h30l-3 15H13z"/><path stroke="#fff" stroke-width="3" d="M37 20l7-9" fill="none"/><g class="g-w"><circle cx="17" cy="40" r="5" fill="#fff"/><path stroke="#4a2378" stroke-width="2" d="M17 36v8M13 40h8"/></g><g class="g-w"><circle cx="32" cy="40" r="5" fill="#fff"/><path stroke="#4a2378" stroke-width="2" d="M32 36v8M28 40h8"/></g></g>'),pic:G+'kabadi.gif',d:'Buy scrap, sell it to factories, grow from a jhola to a truck.',g:'kabadi'},
+ {n:'Mummy',t:'Mummy Aa Gayi!',i:ic('#7d1044','<g class="g-face"><circle cx="24" cy="29" r="14" fill="#c98a5a"/><path fill="#1b1424" d="M9 28q0-18 15-18t15 18q-7-9-15-9T9 28z"/><circle cx="24" cy="21" r="2.500" fill="#ff3b3b"/><path stroke="#1b1424" stroke-width="2.500" d="M15 26l6 3M33 26l-6 3M19 37q5-4 10 0" fill="none"/></g><g class="g-slap"><rect x="38" y="6" width="10" height="27" rx="5" fill="#ffc53a"/><path stroke="#d81e5b" stroke-width="3" stroke-linecap="round" fill="none" d="M39 19l4-6 4 6"/></g>'),pic:G+'mummy.gif',d:'Watch reels in secret. Hide the phone before Mummy opens the door.',g:'mummy'},
+ {n:'Dhaayn',t:'Dhaayn Dhaayn!',i:ic('#e8542f','<path class="g-boom" fill="#ffc53a" d="M26 5l5 12 13-5-6 12 10 7-13 2 1 14-10-9-10 9 1-14-13-2 10-7-6-12 13 5z"/><circle class="g-core" cx="26" cy="26" r="6" fill="#fff"/><g class="g-spark" fill="#fff"><circle cx="26" cy="13" r="2"/><circle cx="38" cy="30" r="2"/><circle cx="14" cy="31" r="2"/></g>'),pic:G+'dhaayn.gif',d:'A filmy gun fight. 5 levels, 5 bosses, one chaiwala to save.',g:'dhaayn'},
  {n:'Grocery',t:'Grocery Shop',pic:'images/grocery.jpg',i:'<img src="images/icon-grocery.png" alt="" width="50" height="50">',d:'A clean grocery store app: categories, recent visits, best discounts.',s:'Java, XML',l:H+'GroceryShopApp',b:'See the code'},
  {n:'Fitness',t:'Activity Tracker',pic:'images/activity.jpg',i:'<img src="images/icon-activity.png" alt="" width="50" height="50">',d:'Plan your exercises and track the time you spend on them.',s:'Java, XML, SQLite',l:H+'ActivityTrackerApp',b:'See the code'},
  {n:'Chatbot',t:'Chat Builder',pic:'images/chat-builder.gif',i:ic('#2f8f86','<path fill="#fff" d="M8 11h28v18H18l-7 7v-7H8z"/><path fill="#ffc53a" d="M22 24h22v14h-3v6l-6-6H22z"/>'),d:'Drag and drop blocks to build a WhatsApp chatbot.',s:'Node.js, Socket.io, Express',l:H+'ChatBuilder',b:'See the code'},
