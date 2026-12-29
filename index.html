@@ -1,267 +1,440 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<meta charset="utf-8">
-	<title>Rohit Gupta's Resume</title>
-	<meta http-equiv="X-UA-Compatible" content="IE=Edge">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta name="keywords" content="">
-	<meta name="description" content="">
-<!-- 
-Easy Profile Template
-http://www.templatemo.com/tm-467-easy-profile
--->
-	<!-- stylesheet css -->
-	<link rel="stylesheet" href="css/bootstrap.min.css">
-	<link rel="stylesheet" href="css/font-awesome.min.css">
-	<link rel="stylesheet" href="css/templatemo-blue.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rohit Gupta, Android engineer</title>
+<meta name="description" content="Rohit Gupta builds Android apps with Kotlin, Jetpack Compose and Flutter, and makes free desi browser games. Try the phone on the page.">
+<meta name="theme-color" content="#ffc53a">
+<link rel="canonical" href="https://rohitgta77.github.io/myResume/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rohit Gupta, Android engineer">
+<meta property="og:description" content="Android apps for work, desi browser games for fun. The phone on this page works, tap an app.">
+<meta property="og:url" content="https://rohitgta77.github.io/myResume/">
+<meta property="og:image" content="https://rohitgta77.github.io/myResume/images/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%237d1044'/%3E%3Cpath fill='%23ffc53a' d='M5 20v-4l5-2 3-5h8l4 5 3 2v4z'/%3E%3Ccircle cx='11' cy='21' r='3.500' fill='%23fff4dc'/%3E%3Ccircle cx='23' cy='21' r='3.500' fill='%23fff4dc'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Mukta:wght@400;600&display=swap">
+<style>
+:root{--gold:#ffc53a;--plum:#7d1044;--ink:#2b0a1c;--paper:#fffaf0;--night:#1c1240;--red:#d81e5b;--teal:#14696b;--tar:#2d2b38;--pad:clamp(20px,6vw,88px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.6 Mukta,system-ui,sans-serif}
+h1,h2,h3,p,ul,dl,dd,ol{margin:0;padding:0}
+ul,ol{list-style:none}
+h1,h2,h3,.btn,nav,.plate{font-family:"Baloo 2",system-ui,sans-serif}
+h1,h2,h3{font-weight:800;line-height:1.02;text-wrap:balance}
+h2{font-size:clamp(38px,6vw,68px)}
+h3{font-size:clamp(25px,3vw,34px)}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:8px}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:4px 26px;border-radius:14px;font-weight:600;font-size:20px;text-decoration:none;background:var(--plum);color:#fff;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(1px)}
+.btn.line{background:none;color:var(--ink);box-shadow:inset 0 0 0 3px var(--ink)}
+section{padding:clamp(72px,10vw,130px) var(--pad)}
+.lead{max-width:56ch;margin-top:14px}
+
+nav{position:sticky;top:0;z-index:20;display:flex;gap:clamp(16px,3vw,34px);align-items:center;padding:0 var(--pad);height:58px;background:var(--gold);font-weight:600}
+nav a{text-decoration:none;padding:8px 0}nav a:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:3px}
+nav a:first-child{margin-right:auto;font-weight:800;font-size:22px}
+
+/* hero */
+.hero{background:var(--gold);padding-top:clamp(20px,4vw,50px);display:grid;grid-template-columns:minmax(0,1.25fr) auto;gap:40px clamp(30px,6vw,100px);align-items:center}
+h1{font-size:clamp(64px,12.500vw,184px);line-height:.82;letter-spacing:-.03em;color:var(--plum)}
+.say{font:600 clamp(23px,2.700vw,36px)/1.2 "Baloo 2",sans-serif;margin:26px 0 12px;max-width:21ch;text-wrap:balance}
+.hero .lead{margin-top:0;max-width:44ch}
+.go{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+
+/* the phone */
+.phonebox{justify-self:center;text-align:center}
+.phonebox>p{font:600 19px/1.3 "Baloo 2",sans-serif;margin-bottom:12px}
+.phone{position:relative;width:312px;height:632px;padding:12px;border-radius:46px;background:#120b22;box-shadow:0 26px 50px -18px rgba(60,20,0,.55);text-align:left}
+.screen{position:relative;height:100%;border-radius:35px;overflow:hidden;background:linear-gradient(#2a1a5e,#7d1044 62%,#e2574c);color:#fff}
+.bar{position:relative;z-index:3;display:flex;justify-content:space-between;padding:9px 22px 0;font-size:14px;font-weight:600;line-height:1.4}
+.bar i{position:absolute;left:50%;top:10px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#120b22}
+.home{position:absolute;inset:0;padding:44px 16px 0}
+.card{display:flex;gap:12px;align-items:center;background:rgba(255,255,255,.16);border-radius:20px;padding:10px;margin-bottom:14px;line-height:1.25;font-size:15px}
+.card img{width:58px;height:58px;border-radius:14px}
+.card b{font:800 20px/1.1 "Baloo 2",sans-serif;display:block}
+.apps{display:grid;grid-template-columns:repeat(4,1fr);gap:11px 4px}
+.app{display:block;width:100%;text-align:center;font-size:12.500px;line-height:1.2;text-decoration:none;color:#fff}
+.app svg,.app>img{width:50px;height:50px;margin:0 auto 4px;border-radius:15px;transition:transform .15s}
+.app:hover>*{transform:scale(1.08)}.app:active>*,.app.hit>*{transform:scale(.84)}
+.dock{position:absolute;left:12px;right:12px;bottom:24px;padding:11px 6px 9px;border-radius:24px;background:rgba(255,255,255,.18)}
+/* a finger shows that the phone works, until the visitor taps */
+.finger{position:absolute;z-index:5;left:0;top:0;width:58px;pointer-events:none;transition:transform .7s cubic-bezier(.4,0,.2,1);filter:drop-shadow(0 4px 5px rgba(20,0,30,.45))}
+.finger svg{transform-origin:20px 6px;transition:transform .15s}.finger.down svg{transform:scale(.86)}
+.finger::before{content:"";position:absolute;left:-14px;top:-20px;width:62px;height:62px;border-radius:50%;border:5px solid var(--gold);opacity:0;transform:scale(.3)}
+.finger.down::before{animation:ring .6s ease-out}
+@keyframes ring{0%{opacity:1;transform:scale(.3)}100%{opacity:0;transform:scale(1.25)}}
+.gest{position:absolute;z-index:6;left:50%;bottom:0;width:150px;height:22px;margin-left:-75px}
+.gest::after{content:"";position:absolute;left:30px;right:30px;top:9px;height:5px;border-radius:3px;background:currentColor}
+.open{position:absolute;inset:0;z-index:2;background:var(--paper);color:var(--ink);padding-top:36px;display:flex;flex-direction:column;animation:open .22s ease-out}
+.open[hidden]{display:none}
+@keyframes open{from{transform:scale(.6);opacity:0;border-radius:60px}}
+.pic{height:190px;overflow:hidden;display:grid;place-items:center}
+.pic img{width:100%;height:100%;object-fit:cover}.pic svg{width:104px;height:104px;border-radius:28px}
+.txt{padding:18px 18px 0;font-size:16px;line-height:1.5}
+.txt h3{font-size:27px;margin-bottom:6px}.txt small{display:block;margin-top:8px;font-size:14px;color:#6a4557}
+.do{margin-top:auto;padding:0 18px 38px;display:grid;gap:9px}
+.do .btn{justify-content:center;min-height:46px;font-size:18px}
+.screen.in .bar{color:var(--ink)}.screen.in .gest{color:var(--ink)}
+.play{position:absolute;inset:0;z-index:4;background:#120b22}
+.play iframe{border:0;width:384px;height:777px;transform:scale(.75);transform-origin:0 0}
+.screen.playing .bar{visibility:hidden}.screen.playing .gest{color:#fff;mix-blend-mode:difference}
+
+/* work */
+.work article{display:grid;grid-template-columns:1.1fr 1fr;gap:24px clamp(28px,5vw,80px);align-items:center;margin-top:clamp(44px,6vw,80px)}
+.work article:nth-of-type(2) img{order:2}
+.work article img{width:100%;border-radius:22px}
+.work article p{margin:12px 0 0;max-width:46ch}
+.work .tech{color:#7a4d63;font-size:16px}
+.work article a{font-weight:600;text-decoration-color:var(--red);text-decoration-thickness:3px;text-underline-offset:5px}
+.work article a.st{display:inline-block;margin-right:22px;margin-top:14px;padding:6px 0}
+.note{font-size:15px;color:#7a4d63;margin-top:20px}
+.own{margin-top:clamp(70px,9vw,120px)}
+.more>a{text-decoration:none;font-weight:400}.more>a:hover h3{text-decoration:underline;text-decoration-color:var(--red)}
+.pica{display:block;aspect-ratio:10/7;border-radius:18px;overflow:hidden;background:#e8f6fd;margin-bottom:16px}.pica img{width:100%;height:100%;object-fit:cover}
+.chat{position:relative}.chat img{position:absolute;left:0;bottom:0;height:108%;object-position:0 50%}
+.more{margin-top:36px;display:grid;grid-template-columns:repeat(3,1fr);gap:30px clamp(24px,4vw,60px)}
+.more h3{font-size:24px;margin-bottom:6px}.more p{font-size:17px;line-height:1.5}
+
+/* games */
+.games{background:var(--night);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(18px,3vw,38px);margin:44px 0 36px}
+.grid a{text-decoration:none;display:block}
+.shot{display:block;aspect-ratio:3/2;border-radius:20px;overflow:hidden;background:#33246b;transition:transform .2s}
+.shot img{width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .3s}.shot img.on{opacity:1}
+.grid a:hover .shot{transform:translateY(-5px)}
+.grid p{margin-top:12px;line-height:1.4}
+.games .btn{background:var(--gold);color:var(--ink)}
+
+/* road: plain list first, turns into a drive when JS runs and motion is fine */
+.road{background:#f7a05c;padding-bottom:70px}
+.stops{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:26px;margin-top:36px}
+.board{background:var(--paper);border:7px solid var(--plum);border-radius:12px;padding:clamp(16px,2.200vw,28px)}
+.board h3{color:var(--plum)}
+.board .when{font:600 19px/1.3 "Baloo 2",sans-serif;margin:6px 0 10px}
+.board p{line-height:1.45}
+.board .logo{float:right;margin:0 0 6px 12px}.work article img.logo{width:64px;border-radius:14px;margin-bottom:12px}
+.legs,.mark,.stone,.car,.tar,.sky,.jump{display:none}
+.drive .road{height:420vh;padding:0;background:none}
+.drive .view{position:sticky;top:58px;height:calc(100vh - 58px);height:calc(100svh - 58px);overflow:hidden;display:flex;flex-direction:column}
+.drive .sky{display:block;position:absolute;inset:0;opacity:0;transition:opacity .8s}.drive .sky.on{opacity:1}
+.sky:nth-of-type(1){background:linear-gradient(#ffd98a,#f7a05c)}
+.sky:nth-of-type(2){background:linear-gradient(#8fd3d6,#f3e3a6)}
+.sky:nth-of-type(3){background:linear-gradient(#f0894f,#f9cd77)}
+.sky:nth-of-type(4){background:linear-gradient(#a88ee0,#f7a6a0)}
+.rh{position:relative;z-index:5}
+.drive .rh{padding:clamp(12px,3vh,30px) var(--pad) 0;display:flex;flex-wrap:wrap;gap:8px 30px;align-items:center;justify-content:space-between}
+.drive .rh h2{font-size:clamp(32px,5vw,58px)}
+.drive .jump{display:flex;gap:6px}
+.jump button{font:600 17px/1 "Baloo 2",sans-serif;min-height:44px;padding:0 13px;border-radius:12px}
+.jump button[aria-current=true]{background:var(--ink);color:#fff}
+.drive .stops{position:absolute;inset:0;margin:0;display:block;will-change:transform}
+.drive .stop{position:absolute;top:clamp(108px,19vh,170px);bottom:23%;width:100vw;padding:0 var(--pad);display:flex;flex-direction:column}
+.drive .board{width:min(560px,100%);position:relative;z-index:2}
+.drive .legs{display:block;flex:1;width:min(560px,100%);position:relative}
+.legs::before,.legs::after{content:"";position:absolute;top:0;bottom:-6px;width:13px;background:#5a0b31;left:16%}.legs::after{left:auto;right:16%}
+.drive .mark{display:block;position:absolute;right:var(--pad);bottom:-2px;width:min(40vw,540px);max-height:92%}
+.drive .stone{display:block;position:absolute;z-index:3;left:calc(var(--pad) + 600px);bottom:-4px;width:104px}
+.drive .tar{display:block;position:absolute;left:0;right:0;bottom:0;height:23%;background:linear-gradient(#8a6a3a 0 9%,var(--tar) 9%)}
+.tar::after{content:"";position:absolute;left:0;right:0;top:56%;height:7px;background:repeating-linear-gradient(90deg,#fff4dc 0 70px,transparent 70px 130px);background-position-x:var(--x,0)}
+.drive .car{display:block;position:absolute;z-index:4;left:calc(var(--pad) + 40px);bottom:11%;width:clamp(150px,20vw,250px)}
+.car g{transform-box:fill-box;transform-origin:center;transform:rotate(var(--r,0deg))}
+
+/* skills, about */
+.skills dl{margin-top:36px}
+.skills div{display:grid;grid-template-columns:220px 1fr;gap:4px 30px;padding:18px 0;border-top:3px solid var(--ink)}
+.skills dt{font:800 26px/1.2 "Baloo 2",sans-serif;color:var(--plum)}
+.skills dd{font-size:clamp(19px,2vw,24px);line-height:1.45}
+.about{background:var(--teal);color:#fff;display:grid;grid-template-columns:minmax(220px,360px) 1fr;gap:36px clamp(30px,6vw,90px);align-items:center}
+.about>img{border-radius:28px;width:100%}
+.about li{padding:7px 0 7px 34px;position:relative;font-size:20px;line-height:1.4}
+.about li::before{content:"";position:absolute;left:0;top:15px;width:18px;height:10px;background:var(--gold);clip-path:polygon(0 0,60% 0,100% 50%,60% 100%,0 100%)}
+.about ul{margin-top:18px}
+
+/* truck */
+.end{background:linear-gradient(#a88ee0,#f7a6a0 60%,var(--tar) 60%);padding-bottom:60px}
+.truck{max-width:900px;margin:auto;position:relative}
+.body{background:#e8542f;border:10px solid var(--gold);border-radius:20px 20px 0 0;padding:clamp(20px,4vw,46px);text-align:center;box-shadow:inset 0 0 0 7px var(--teal)}
+.body h2{color:#fff}
+.horn{display:flex;justify-content:center;gap:clamp(8px,2vw,22px);width:100%;font:800 clamp(27px,6.500vw,66px)/1 "Baloo 2",sans-serif;color:var(--gold);padding:12px 0 6px;transition:transform .1s}
+.horn:active,.horn.on{transform:scale(1.05)}.horn b{font-weight:800;color:#fff}
+.body>p{color:#fff;font-size:19px;max-width:44ch;margin:8px auto 22px}
+.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.ways a{font:600 19px/1.2 "Baloo 2",sans-serif;background:var(--paper);border-radius:12px;min-height:56px;display:grid;place-items:center;text-decoration:none;padding:8px}
+.ways a:first-child{grid-column:1/-1;background:var(--ink);color:#fff;font-size:clamp(20px,3vw,28px);min-height:68px}
+.ways a:hover{background:var(--gold);color:var(--ink)}
+.bump{height:74px;background:repeating-linear-gradient(115deg,#1b1424 0 28px,var(--gold) 28px 56px);display:flex;align-items:center;justify-content:space-between;padding:0 20px;border-radius:0 0 10px 10px}
+.lamp{width:52px;height:30px;border-radius:8px;background:#b3122f;border:4px solid #1b1424}.on~.x,.truck.beep .lamp{background:#ff5a5a;box-shadow:0 0 26px 6px #ff5a5a}
+.plate{background:#fff;color:#111;font-weight:800;font-size:24px;line-height:1;border:4px solid #1b1424;border-radius:8px;padding:9px 16px 5px}
+.wheels{display:flex;justify-content:space-between;padding:0 7%}.wheels i{width:17%;height:50px;background:#120d1c;border-radius:0 0 14px 14px}
+footer{background:var(--tar);color:#d9d3e6;text-align:center;padding:0 20px 34px;font-size:16px}
+
+@media(max-width:900px){
+.hero{grid-template-columns:1fr}
+.work article{grid-template-columns:1fr}.work article:nth-of-type(2) img{order:0}
+.more{grid-template-columns:1fr 1fr}
+.drive .mark{width:62vw;right:-4vw;opacity:.75}
+.drive .stone{left:auto;right:7vw;width:74px;bottom:-4px}
+.drive .car{left:7vw}
+}
+@media(max-width:600px){
+body{font-size:17px}
+nav{gap:17px}nav a:first-child{display:none}nav{justify-content:space-between}
+.grid,.more,.about{grid-template-columns:1fr}.about>img{max-width:240px}
+.skills div{grid-template-columns:1fr}
+.ways{grid-template-columns:1fr 1fr}
+.board p{font-size:16px}.board .when{font-size:17px}
+.jump button{padding:0 9px}
+.drive .stop{top:clamp(112px,18vh,140px)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
 </head>
-<body data-spy="scroll" data-target=".navbar-collapse">
+<body>
+<nav aria-label="Page"><a href="#top">Rohit Gupta</a><a href="#work">Work</a><a href="#games">Games</a><a href="#road">Journey</a><a href="#contact">Contact</a></nav>
 
-<!-- preloader section -->
-<div class="preloader">
-	<div class="sk-spinner sk-spinner-wordpress">
-       <span class="sk-inner-circle"></span>
-     </div>
-</div>
-
-<!-- header section -->
-<header>
-	<div class="container">
-		<div class="row">
-			<div class="col-md-12 col-sm-12">
-				<img src="images/tm-easy-profile.png" class="img-responsive img-circle tm-border" alt="templatemo easy profile" style="width: 200px; height: 200px;">
-				<hr>
-				<h1 class="tm-title bold shadow">Hi, I am Rohit</h1>
-				<h1 class="white bold shadow">Software Developer</h1>
-			</div>
-		</div>
-	</div>
-</header>
-
-<!-- about and skills section -->
-<section class="container">
-	<div class="row">
-		<div class="col-md-6 col-sm-12">
-			<div class="about">
-				<h3 class="accent">Profile</h3>
-				<h2>Objective</h2>
-				<p>To work in a Challenging Environment where I can implement Technology for the growth of Organization and in the process also upgrade my skills in the field of development.</p>
-			</br>
-			<a href="doc/RohitGuptaResume.pdf" target="_blank">Download Resume</a></br></br>
-			<!-- </br>
-				<p>Theme</br>
-					<a href="index-orange.html">Orange</a></br>
-					<a href="index-green.html">Green</a></br>
-					<a href="index-gray.html">Gray</a></br>
-					<a href="index.html">Blue</a></br>
-				</p> -->
-			</div>
-		</div>
-		<div class="col-md-6 col-sm-12">
-			<div class="skills">
-				<h2 class="white">Skills</h2>
-				<strong>ASP.Net with C#</strong>
-				<span class="pull-right">80%</span>
-					<div class="progress">
-						<div class="progress-bar progress-bar-primary" role="progressbar" 
-                        aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" style="width: 80%;"></div>
-					</div>
-				<strong>MySQL Sever</strong>
-				<span class="pull-right">90%</span>
-					<div class="progress">
-						<div class="progress-bar progress-bar-primary" role="progressbar" 
-                        aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" style="width: 90%;"></div>
-					</div>
-					<strong>Android</strong>
-				<span class="pull-right">50%</span>
-					<div class="progress">
-						<div class="progress-bar progress-bar-primary" role="progressbar" 
-                        aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" style="width: 50%;"></div>
-					</div>
-					<strong>Core Java</strong>
-				<span class="pull-right">60%</span>
-					<div class="progress">
-						<div class="progress-bar progress-bar-primary" role="progressbar" 
-                        aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 60%;"></div>
-					</div>
-
-				<strong>UI/UX Design</strong>
-				<span class="pull-right">85%</span>
-					<div class="progress">
-						<div class="progress-bar progress-bar-primary" role="progressbar" 
-                        aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" style="width: 85%;"></div>
-					</div>
-					
-					<strong>Python</strong>
-				<span class="pull-right">30%</span>
-					<div class="progress">
-						<div class="progress-bar progress-bar-primary" role="progressbar" 
-                        aria-valuenow="30" aria-valuemin="0" aria-valuemax="100" style="width: 30%;"></div>
-					</div>
-					<strong>Jquery</strong>
-				<span class="pull-right">80%</span>
-					<div class="progress">
-						<div class="progress-bar progress-bar-primary" role="progressbar" 
-                        aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" style="width: 80%;"></div>
-					</div>
-			</div>
-		</div>
-	</div>
+<main id="top">
+<section class="hero">
+  <div>
+    <h1>Rohit Gupta</h1>
+    <p class="say">I build Android apps for work and desi games for fun.</p>
+    <p class="lead">8 years with Kotlin, Jetpack Compose and Flutter. My latest work is on Adobe Photoshop and Adobe Express for Android.</p>
+    <div class="go"><a class="btn" href="#work">See my work</a><a class="btn line" href="doc/RohitGuptaResume.pdf">Resume (PDF)</a></div>
+  </div>
+  <div class="phonebox">
+    <p>This phone works. Tap an app.</p>
+    <div class="phone"><div class="screen" id="screen">
+      <div class="bar"><span id="clock">9:41</span><i></i><span>5G</span></div>
+      <div class="home" id="home">
+        <div class="card"><img src="images/rohit.jpg" alt="" width="58" height="58"><span><b>Rohit Gupta</b>Android engineer, Noida</span></div>
+        <div class="apps" id="apps"></div>
+        <div class="apps dock" id="dock"></div>
+      </div>
+      <div class="open" id="open" role="region" aria-label="Open app" hidden></div>
+      <div class="finger" id="finger" aria-hidden="true" hidden><svg viewBox="0 0 58 72"><path fill="#ffe0bd" stroke="#2b0a1c" stroke-width="3" stroke-linejoin="round" d="M14 11q0-8 7-8t7 8v21q3-4 8-3 4 1 5 5 4-3 8 0 3 2 3 6v14q0 16-16 16h-8q-8 0-12-7L4 47q-3-6 2-8 4-2 8 3z"/></svg></div>
+      <button class="gest" id="back" aria-label="Phone home screen"></button>
+    </div></div>
+  </div>
 </section>
 
-<!-- education and languages -->
-<section class="container">
-	<div class="row">
-		<div class="col-md-7 col-sm-12">			
-			<div class="experience">
-				<h2 class="white">Experiences</h2>
-					<div class="experience-content">
-						<h4 class="experience-title accent">Android and Web Developer</h4>
-						<div class="row">
-							<div class="col-md-1"></div>
-							<div class="col-md-11">
-								<h6>Divigo India Private Limited <i style="font-size: smaller;">(Sep 2020 – Present)</i></h6>
-						
-								<p class="education-description">Java and Android Developer responsible for Design and build advanced applications for the Android platform.
-								Collaborate with cross-functional teams to define, design, and ship new features.
-								Work with outside data sources and APIs.
-								Unit-test code for robustness, including edge cases, usability, and general reliability. </p>
-							</div>
-						</div>						
-					</div>
-					<!-- OPTICODE TECHNOLOGIES PVT. LTD. -->
-					<div class="experience-content">
-						<h4 class="experience-title accent">Web Application Developer</h4>
-						<div class="row">
-							<div class="col-md-1"></div>
-							<div class="col-md-11">
-								<h6>OPTICODE TECHNOLOGIES PVT. LTD. <i style="font-size: smaller;">(Dec 2018 – Sep 2020)</i></h6>
-						
-								<p class="education-description">Full Stack Web Application Developer responsible for planning architecture, coding, versioning and maintaining a GST based portal. 
-								Developed custom modules and components namely, Query Creator, Request Handler, Validation Engine etc. 
-								Built a general-purpose class library to import data in bulk from excel sheet to database irrespective of its template and header. 
-								Created myGSTCafe product License generating by portal.
- 								</p>
-							</div>
-						</div>						
-					</div>					
-			</div>
-		</div>
-		<div class="col-md-5 col-sm-12">
-			<div class="languages">
-				<h2>TRAININGS</h2>
-				<ul>
-					<li>Training on Python Mar 2019 to July 2019 SoftPro India Summer Training on Python & ITS application in IOT, Lucknow</li>
-				</ul>
-				<ul>
-					<li>
-						Training on ASP.NET Feb 2017 to Apr 2017 Microsoft summer training on basic knowledge on ASP.NET with C#, Kanpur.
-					</li>
-				</ul>
-			</div>
-		</div>
-	</div>
+<section class="work" id="work">
+  <h2>Apps I've worked on</h2>
+  <article>
+    <img src="images/photo-editing.svg" alt="Drawing: a dull photo turns bright as the sliders move" width="600" height="380" loading="lazy">
+    <div><h3>Adobe Photoshop for Android</h3>
+    <p>I design and build UI components in Jetpack Compose, improve the real-time editing features, and tune performance so edits feel smooth.</p>
+    <p class="tech">Kotlin, Jetpack Compose, MVVM, Coroutines, Retrofit, Hilt, Firebase</p>
+    <a class="st" href="https://play.google.com/store/apps/details?id=com.adobe.photoshop.retail">Photoshop on Google Play</a> <a class="st" href="https://github.com/Rohitgta77/photoshop-android-work">What I did</a></div>
+  </article>
+  <article>
+    <img src="images/poster-design.svg" alt="Drawing: shapes and words land on a page and make a poster" width="600" height="380" loading="lazy">
+    <div><h3>Adobe Express for Android</h3>
+    <p>Core Android features for the app people use to make posters, posts and other on-brand content quickly.</p>
+    <p class="tech">Kotlin, Jetpack Compose, MVVM, Adobe SDKs</p>
+    <a class="st" href="https://play.google.com/store/apps/details?id=com.adobe.spark.post">Express on Google Play</a> <a class="st" href="https://github.com/Rohitgta77/express-android-work">What I did</a></div>
+  </article>
+  <article>
+    <img src="images/amala-earth.svg" alt="Drawing: a shelf of sustainable things" width="600" height="420" loading="lazy">
+    <div><img class="logo" src="images/logo-amala-earth.png" alt="" width="64" height="64"><h3>Amala Earth</h3>
+    <p>Shopping app for sustainable fashion, home decor and food. I built it in Flutter with Clean Architecture.</p>
+    <p class="tech">Flutter, Dart, Shopify, Firebase, SQLite</p>
+    <a class="st" href="https://play.google.com/store/apps/details?id=com.amala.earth">Amala Earth on Google Play</a> <a class="st" href="https://github.com/Rohitgta77/amala-earth-app">What I did</a></div>
+  </article>
+  <div class="more">
+    <a href="https://github.com/Rohitgta77/snap-pe-app"><span class="pica"><img src="images/snap-pe.svg" alt="Drawing: new orders on a phone and a delivery scooter" loading="lazy"></span><h3>Snap Pe</h3><p>Shops see their orders, delivery people see what to deliver. Flutter and Firebase.</p></a>
+    <a href="https://github.com/Rohitgta77/live-agent-app"><span class="pica"><img src="images/live-agent.svg" alt="Drawing: a chat with a customer" loading="lazy"></span><h3>Live Agent</h3><p>One shop, many people answering customer chats together. Android and Socket.io.</p></a>
+    <a href="https://github.com/Rohitgta77/mygstcafe-work"><span class="pica"><img src="images/mygstcafe.svg" alt="Drawing: a GST return being filed" loading="lazy"></span><h3>MyGSTcafe</h3><p>GST software to upload invoices and file returns. ASP.NET and SQL Server.</p></a>
+  </div>
+  <p class="note">These pictures are my own drawings, not screens from the apps.</p>  <h2 class="own">My own projects</h2>
+  <div class="more">
+    <a href="https://github.com/Rohitgta77/GroceryShopApp"><span class="pica"><img src="images/grocery.jpg" alt="Grocery Shop app: home screen and a papaya product page" loading="lazy"></span><h3>Grocery Shop</h3><p>An online grocery store app in Java. It's my most starred repo on GitHub.</p></a>
+    <a href="https://github.com/Rohitgta77/weatherApp"><span class="pica"><img src="images/weather.jpg" alt="Weather app: today's weather and the 7 day forecast" loading="lazy"></span><h3>Weather</h3><p>Live weather and a 7 day forecast, in Flutter.</p></a>
+    <a href="https://github.com/Rohitgta77/ChatBuilder"><span class="pica chat"><img src="images/chat-builder.gif" alt="Recording: dragging blocks to build a chatbot" loading="lazy"></span><h3>Chat Builder</h3><p>Drag and drop blocks to build a WhatsApp chatbot. Node.js and Socket.io.</p></a>
+    <a href="https://github.com/Rohitgta77/HomeAutomationSystem"><span class="pica"><img src="images/home-automation.jpg" alt="The Arduino circuit in a box next to a glowing bulb" loading="lazy"></span><h3>Home Automation</h3><p>Switch lights and fans from a phone, with an Arduino and Bluetooth.</p></a>
+    <a href="https://github.com/Rohitgta77/ActivityTrackerApp"><span class="pica"><img src="images/activity.jpg" alt="Activity Tracker app: timers for triceps and biceps" loading="lazy"></span><h3>Activity Tracker</h3><p>Fitness app to plan exercises and track time.</p></a>
+    <a href="https://github.com/Rohitgta77/DesiBillsApp"><span class="pica"><img src="images/desi-bills.svg" alt="Drawing: a shop bill filling up" loading="lazy"></span><h3>Desi Bills</h3><p>Bills in the desi format, made for older people that new apps usually forget. (This one is a drawing.)</p></a>
+  </div></section>
+
+<section class="games" id="games">
+  <h2>Games I made for fun</h2>
+  <p class="lead">Free, nothing to install, on phone and computer. These clips are real gameplay. Tap one to play.</p>
+  <div class="grid">
+    <a href="https://rohitgta77.github.io/games/highway.html"><span class="shot"><img data-src="https://rohitgta77.github.io/games/highway.gif" alt="Highway Raja gameplay"></span><p>Race from Jaipur to Delhi through 5 cities in 5 cars.</p></a>
+    <a href="https://rohitgta77.github.io/games/kabadi.html"><span class="shot"><img data-src="https://rohitgta77.github.io/games/kabadi.gif" alt="Kabadi Raja gameplay"></span><p>Buy scrap, sell it to factories, and grow from a jhola to a truck.</p></a>
+    <a href="https://rohitgta77.github.io/games/mummy.html"><span class="shot"><img data-src="https://rohitgta77.github.io/games/mummy.gif" alt="Mummy Aa Gayi! gameplay"></span><p>Watch reels in secret. Hide the phone before Mummy opens the door.</p></a>
+    <a href="https://rohitgta77.github.io/games/dhaayn.html"><span class="shot"><img data-src="https://rohitgta77.github.io/games/dhaayn.gif" alt="Dhaayn Dhaayn! gameplay"></span><p>A filmy gun fight. 5 levels, 5 bosses, and one chaiwala to save.</p></a>
+  </div>
+  <a class="btn" href="https://rohitgta77.github.io/games/">All games</a>
 </section>
 
-<!-- Project and experience -->
-<section class="container">
-	<div class="row">
-		<div class="col-md-4 col-sm-12">
-			<div class="education">
-				<h2 class="white">Education</h2>
-					<div class="education-content">
-						<h4 class="education-title accent">Master of Computer Application (MCA)</h4>
-							<div class="education-school">
-								<h6>2017 - 2019</h6>
-							</div>
-						<p class="education-description">MCA from Kanpur Institute of Technology College, Scored 80.82%.</p>
-					</div>
-					<div class="education-content">
-						<h4 class="education-title accent">Bachelor of Computer Application (BCA)</h4>
-							<div class="education-school">
-								<h6>2014 - 2017</h6>
-							</div>
-						<p class="education-description">BCA from College of management studies, Scored 66.48%.</p>
-					</div>
-			</div>			
-		</div>
-		<div class="col-md-8 col-sm-12">
-			<div class="contact">
-				<h2>Project (Work Sample)</h2>
+<section class="road" id="road"><div class="view">
+  <div class="sky on"></div><div class="sky"></div><div class="sky"></div><div class="sky"></div>
+  <div class="rh"><h2>The road so far</h2><div class="jump" id="jump"></div></div>
+  <ol class="stops" id="stops">
+    <li class="stop">
+      <div class="board"><h3>Opticode Technology</h3><p class="when">Software Engineer, Jan 2019 to Sep 2020</p><p>First job. I built a GST web portal in ASP.NET, and apps that talk to REST services and store data in SQLite.</p></div><div class="legs"></div>
+      <svg class="mark" viewBox="0 0 400 300" aria-hidden="true"><g fill="#b5512f"><path d="M20 300V170l50-34v34l50-34v34l50-34v34l50-34v164z"/><path d="M250 300l8-240h30l8 240zM318 300l7-190h26l7 190z"/></g><path fill="#fff4dc" opacity=".6" d="M262 74h22v12h-22zM328 124h20v10h-20z"/><path fill="#ffd98a" d="M42 206h26v30H42zM92 206h26v30H92zM142 206h26v30h-26zM42 254h26v46H42zM92 254h26v30H92zM142 254h26v30h-26z"/><g fill="#fff4dc" opacity=".75"><circle cx="274" cy="38" r="17"/><circle cx="298" cy="22" r="22"/><circle cx="332" cy="14" r="26"/><circle cx="344" cy="88" r="13"/><circle cx="366" cy="74" r="18"/></g></svg>
+      <svg class="stone" viewBox="0 0 100 120" aria-hidden="true"><path fill="#fff" d="M4 120V48a46 46 0 0 1 92 0v72z"/><path fill="#ffc53a" d="M4 50v-2a46 46 0 0 1 92 0v2z"/><g font-family="Baloo 2" font-weight="800" text-anchor="middle" fill="#2b0a1c"><text x="50" y="39" font-size="21">2019</text><text x="50" y="78" font-size="21">कानपुर</text><text x="50" y="102" font-size="18">Kanpur</text></g></svg></li>
+    <li class="stop">
+      <div class="board"><h3>Divigo India</h3><p class="when">Android Developer, Sep 2020 to Apr 2022</p><p>I moved to Android full time. Bluetooth, camera, notifications and maps, plus a merchant app and a live chat app, from the first idea to the Play Store.</p></div><div class="legs"></div>
+      <svg class="mark" viewBox="0 0 400 300" aria-hidden="true"><g fill="#2f8f86"><path d="M60 300V60h34v240zM306 300V60h34v240z"/><path d="M54 112h46v10H54zM300 112h46v10h-46zM54 176h46v10H54zM300 176h46v10h-46z"/><path d="M58 60q19-44 38 0zM304 60q19-44 38 0z"/><path d="M75 34V14h4v20zM321 34V14h4v20z"/><path fill-rule="evenodd" d="M90 130h220v170h-50v-52q0-52-60-82-60 30-60 82v52H90z"/><path d="M90 118h220v13H90z"/></g><path fill="#f3e3a6" d="M112 140h16v14h-16zM142 140h16v14h-16zM242 140h16v14h-16zM272 140h16v14h-16z"/></svg>
+      <svg class="stone" viewBox="0 0 100 120" aria-hidden="true"><path fill="#fff" d="M4 120V48a46 46 0 0 1 92 0v72z"/><path fill="#ffc53a" d="M4 50v-2a46 46 0 0 1 92 0v2z"/><g font-family="Baloo 2" font-weight="800" text-anchor="middle" fill="#2b0a1c"><text x="50" y="39" font-size="21">2020</text><text x="50" y="78" font-size="21">हैदराबाद</text><text x="50" y="102" font-size="17">Hyderabad</text></g></svg></li>
+    <li class="stop">
+      <div class="board"><img class="logo" src="images/logo-amala-earth.png" alt="" width="64" height="64"><h3>Amala Earth</h3><p class="when">Senior Software Engineer, Apr 2022 to Nov 2024</p><p>I built the Flutter shopping app with Shopify and Firebase, with clean, documented, unit tested code. Won employee of the month here.</p></div><div class="legs"></div>
+      <svg class="mark" viewBox="0 0 400 300" aria-hidden="true"><g fill="#a03a35"><path fill-rule="evenodd" d="M92 300V92h216v208h-62V178q0-46-46-46t-46 46v122z"/><path d="M80 78h240v16H80zM104 56h192v22H104zM150 38h100v18H150zM80 176h70v8H80zM250 176h70v8h-70z"/></g><path fill="#f9cd77" d="M112 206h22v50h-22zM266 206h22v50h-22z"/><path fill="#7d2a2a" d="M30 300q-6-60 14-76 20 16 14 76zM344 300q-6-60 14-76 20 16 14 76z"/></svg>
+      <svg class="stone" viewBox="0 0 100 120" aria-hidden="true"><path fill="#fff" d="M4 120V48a46 46 0 0 1 92 0v72z"/><path fill="#ffc53a" d="M4 50v-2a46 46 0 0 1 92 0v2z"/><g font-family="Baloo 2" font-weight="800" text-anchor="middle" fill="#2b0a1c"><text x="50" y="39" font-size="21">2022</text><text x="50" y="78" font-size="22">दिल्ली</text><text x="50" y="102" font-size="18">Delhi</text></g></svg></li>
+    <li class="stop">
+      <div class="board"><h3>Adobe</h3><p class="when">Senior Software Engineer, Dec 2024 to now</p><p>Core Android features for Adobe Express and Adobe Photoshop, working with Adobe's own design and engineering teams.</p></div><div class="legs"></div>
+      <svg class="mark" viewBox="0 0 400 300" aria-hidden="true"><g fill="#4a2f86"><path d="M20 300V96l80-30v234zM116 300V40h74v260zM206 300V120h84v180zM306 300V70l70 26v204z"/></g><g fill="#ffd98a"><path d="M36 122h18v12H36zM64 122h18v12H64zM36 154h18v12H36zM64 186h18v12H64zM36 218h18v12H36zM132 62h16v12h-16zM158 62h16v12h-16zM158 94h16v12h-16zM132 126h16v12h-16zM132 158h16v12h-16zM158 190h16v12h-16zM222 142h20v12h-20zM254 142h20v12h-20zM222 174h20v12h-20zM254 206h20v12h-20zM322 112h16v12h-16zM348 144h16v12h-16zM322 176h16v12h-16zM348 176h16v12h-16z"/></g><path fill="#33205f" d="M0 246h400v14H0zM40 260h14v40H40zM190 260h14v40h-14zM340 260h14v40h-14z"/><path fill="#fff4dc" d="M90 218h190q14 0 18 28H90z"/><path fill="#1f8a8c" d="M104 226h24v11h-24zM138 226h24v11h-24zM172 226h24v11h-24zM206 226h24v11h-24zM240 226h24v11h-24z"/></svg>
+      <svg class="stone" viewBox="0 0 100 120" aria-hidden="true"><path fill="#fff" d="M4 120V48a46 46 0 0 1 92 0v72z"/><path fill="#ffc53a" d="M4 50v-2a46 46 0 0 1 92 0v2z"/><g font-family="Baloo 2" font-weight="800" text-anchor="middle" fill="#2b0a1c"><text x="50" y="39" font-size="21">2024</text><text x="50" y="78" font-size="22">नोएडा</text><text x="50" y="102" font-size="18">Noida</text></g></svg></li>
+  </ol>
+  <div class="tar" id="tar"></div>
+  <svg class="car" id="car" viewBox="0 0 250 104" aria-hidden="true"><path fill="#d81e5b" d="M6 78V56q2-12 22-14l28-4 26-28q6-6 18-6h52q12 0 20 8l26 26 32 6q16 4 16 18v16q0 8-10 8H16Q6 86 6 78z"/><path fill="#ff7aa2" d="M8 58h236v5H8z"/><path fill="#bdeaf0" d="M68 38l22-22q4-4 10-4h20v26zM128 12h22q8 0 14 6l18 20h-54z"/><path fill="#fff1c4" d="M230 50h12q4 4 4 10h-16z"/><path fill="#ffc53a" d="M6 52h10v12H6z"/><path fill="#2b0a1c" d="M112 50h14v4h-14z"/><g><circle cx="60" cy="82" r="21" fill="#1b1424"/><circle cx="60" cy="82" r="11" fill="#fff4dc"/><path stroke="#1b1424" stroke-width="4" d="M50 82h20M60 72v20"/></g><g><circle cx="192" cy="82" r="21" fill="#1b1424"/><circle cx="192" cy="82" r="11" fill="#fff4dc"/><path stroke="#1b1424" stroke-width="4" d="M182 82h20M192 72v20"/></g></svg>
+</div></section>
 
-					<h6><i class="fa fa-hand-o-right" aria-hidden="true"></i>Grocery Shop App (Android Application) <a href="https://github.com/Rohitgta77/GroceryShopApp" target="_blank">On GitHub <i class="fa fa-github" aria-hidden="true"></i></a> / <a href="https://www.youtube.com/watch?v=BNhjgsp3t94" target="_blank">Watch on YouTube <i class="fa fa-youtube" aria-hidden="true"></i></a></h6>
-
-					<h6><i class="fa fa-hand-o-right" aria-hidden="true"></i>Activity Tracker App (Android Application) <a href="https://github.com/Rohitgta77/ActivityTrackerApp" target="_blank"> On GitHub <i class="fa fa-github" aria-hidden="true"></i></a> / <a href="https://www.youtube.com/watch?v=4hSQ7sU-Qo4" target="_blank">Watch on YouTube <i class="fa fa-youtube" aria-hidden="true"></i></a></h6>
-
-					<h6><i class="fa fa-hand-o-right" aria-hidden="true"></i>MyGSTcafe.com (Website and Web Application) <a href="https://mygstcafe.com/" target="_blank"> Visit Website <i class="fa fa-globe" aria-hidden="true"></i></a></h6>
-
-
-					<h6><i class="fa fa-hand-o-right" aria-hidden="true"></i>MyGSTcafe (Chrome Extension) <a href="https://chrome.google.com/webstore/detail/mygstcafe/kalfcfpaabnmkndhefnijjhcndjhnijc?hl=en-US" target="_blank">Visit here <i class="fa fa-globe" aria-hidden="true"></i></a></h6>
-
-					<h6><i class="fa fa-hand-o-right" aria-hidden="true"></i>Indifly Airline Website (Website) <a href="https://github.com/Rohitgta77/Indifly_Airline_Website" target="_blank"> On GitHub <i class="fa fa-github" aria-hidden="true"></i></a></h6>
-
-					<h6><i class="fa fa-hand-o-right" aria-hidden="true"></i>Home Automation (embedded Systems) <a href="https://github.com/Rohitgta77/HomeAutomationSystem" target="_blank">On GitHub <i class="fa fa-github" aria-hidden="true"></i></a> / <a href="https://youtu.be/irOVSldhdBI" target="_blank">Watch on YouTube <i class="fa fa-youtube" aria-hidden="true"></i></a></h6>
-					</p>				
-			</div>
-		</div>		
-	</div>
+<section class="skills">
+  <h2>What I use</h2>
+  <dl>
+    <div><dt>Mobile</dt><dd>Kotlin, Jetpack Compose, Java, Flutter, Dart, SwiftUI</dd></div>
+    <div><dt>AI</dt><dd>Gemini API, Gemini Nano on device, agents, MCP servers, Claude, Cursor, Copilot</dd></div>
+    <div><dt>How I build</dt><dd>MVVM, Clean Architecture, BLoC, SOLID, Coroutines, Hilt, unit tests</dd></div>
+    <div><dt>Backend</dt><dd>Firebase, AWS, GraphQL, REST, Socket.io, SQLite, MongoDB, Shopify, Node.js</dd></div>
+    <div><dt>Shipping</dt><dd>Git, GitHub Actions, GitLab, Jenkins, Docker, Play Store, App Store</dd></div>
+    <div><dt>Web</dt><dd>JavaScript, HTML, CSS, Bootstrap, jQuery, ASP.NET</dd></div>
+  </dl>
 </section>
 
-<!-- Contact -->
-<section class="container">
-	<div class="row">
-		<div class="col-md-12 col-sm-12">
-			<div class="contact">
-				<h2>Contact</h2>
-					<p><i class="fa fa-map-marker"></i><b>Current Residential Address -</b> Vishnu Priya enclave, flat 201,
-						KSR colony, road 3, ameenpur,
-						Modi builders,
-						Hyderabad – 502032	
-					</p>				
-					<p><i class="fa fa-map-marker"></i><b>HomeTown Address -</b> 69/66 B Dana Khori, Kanpur, UP, 208001</p>
-					<p><i class="fa fa-whatsapp"></i><b>Contact / Whatsapp -</b> 9026744092</p>
-					<p><i class="fa fa-envelope"></i><b>Email -</b> <a href="mailto:rohitgta77@gmail.com">rohitgta77@gmail.com</a> </p>
-					<p><i class="fa fa-linkedin" aria-hidden="true"></i><a href="https://www.linkedin.com/in/rohit-gupta-a83209150/" target="_blank">Linkedin</a></p>
-					<p><i class="fa fa-github"></i><a href="https://github.com/Rohitgta77/" target="_blank">Github</a></p>
-					<p><i class="fa fa-youtube"></i><a href="https://www.youtube.com/watch?v=E9SiJsl1nQE" target="_blank">Youtube</a></p>					
-			</div>
-		</div>		
-	</div>
+<section class="about">
+  <img src="images/rohit.jpg" alt="Rohit Gupta" width="460" height="460" loading="lazy">
+  <div><h2>A little about me</h2>
+  <ul>
+    <li>MCA from AKTU in 2019, BCA from MCU in 2017</li>
+    <li>Several robotics awards at college fests, and one for running</li>
+    <li>I sketch, shoot photos and video, and write</li>
+    <li>I post app demos <a href="https://www.youtube.com/channel/UCWkTxS43fy4xwdzI867aN_g">on YouTube</a></li>
+    <li>My goal for 2030 is more open source work</li>
+  </ul></div>
 </section>
 
-<!-- footer section -->
-<footer>
-	<div class="container">
-		<div class="row">
-			<div class="col-md-12 col-sm-12">
-				<p>Copyright &copy; 2020 Rohit Gupta</p>
-				<ul class="social-icons">
-					<li><a href="https://www.linkedin.com/in/rohit-gupta-a83209150/" class="fa fa-linkedin" target="_blank"></a></li>
-					<li><a href="https://www.facebook.com/rohitgta77/" class="fa fa-facebook" target="_blank"></a></li>
-                    <li><a href="mailto:rohitgta77@gmail.com" class="fa fa-google-plus" target="_blank"></a></li>
-					<li><a href="https://github.com/Rohitgta77/" class="fa fa-github" target="_blank"></a></li>
-					<li><a href="https://www.youtube.com/watch?v=E9SiJsl1nQE" class="fa fa-youtube" target="_blank"></a></li>
-					</br>
-					</br>
-					<!-- Badge Code - Do Not Change The Code -->
-					<a class="hitCounter" href="https://visitorshitcounter.com/" target="_blank" title="Hit counter" data-name="e19edcbc0bcbd9d4b1e83b8b9db4409e|1|ip|1|rgb(31, 115, 168);|#ffffff|small|s-hit" style="border-radius: 20px">Hit Counter</a>
-					<script>
-					    document.write("<script type='text/javascript' src='https://visitorshitcounter.com/js/hitCounter.js?v=" + Date.now() + "'><\/script>");
-					</script>
-					<!-- Badge Code End Here -->
+<section class="end" id="contact">
+  <div class="truck" id="truck">
+    <div class="body">
+      <button class="horn" id="horn" aria-label="Horn OK Please. Press to honk"><span>HORN</span><b>OK</b><span>PLEASE</span></button>
+      <p>Press the horn, or send me a message about Android, Flutter or AI work.</p>
+      <div class="ways">
+        <a href="mailto:rohitgta77@gmail.com">rohitgta77@gmail.com</a>
+        <a href="https://www.linkedin.com/in/rohitgta77/">LinkedIn</a><a href="https://github.com/Rohitgta77">GitHub</a><a href="https://www.youtube.com/channel/UCWkTxS43fy4xwdzI867aN_g">YouTube</a>
+        <a href="https://instagram.com/RohitGta77">Instagram</a><a href="https://twitter.com/RohitGta77">Twitter</a><a href="doc/RohitGuptaResume.pdf">Resume</a>
+      </div>
+    </div>
+    <div class="bump"><i class="lamp"></i><span class="plate">ROHIT GTA 77</span><i class="lamp"></i></div>
+    <div class="wheels"><i></i><i></i></div>
+  </div>
+</section>
+</main>
+<footer>Phir milenge. Drive safe.</footer>
 
-				</ul>
-			</div>
-		</div>
-	</div>
-</footer>
+<script>
+(function(){
+'use strict';
+var $=function(id){return document.getElementById(id)}, G='https://rohitgta77.github.io/games/', H='https://github.com/Rohitgta77/', P='https://play.google.com/store/apps/details?id=';
+var calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function ic(bg,inner){return '<svg viewBox="0 0 52 52" aria-hidden="true"><rect width="52" height="52" fill="'+bg+'"/>'+inner+'</svg>'}
+var A=[
+ {n:'Photoshop',r:'photoshop-android-work',t:'Adobe Photoshop',i:ic('#17305c','<circle cx="36" cy="16" r="6" fill="#ffc53a"/><path fill="#ff8a5c" d="M6 42l14-20 9 12 6-6 11 14z"/>'),pic:'images/photo-editing.svg',d:'Photo editing on Android. I build UI components in Jetpack Compose and work on real-time editing.',s:'Kotlin, Compose, MVVM, Hilt',l:P+'com.adobe.photoshop.retail',b:'Open on Google Play'},
+ {n:'Express',r:'express-android-work',t:'Adobe Express',i:ic('#d81e5b','<rect x="13" y="8" width="26" height="36" rx="3" fill="#ffc53a"/><circle cx="26" cy="23" r="8" fill="#7d1044"/><path fill="#7d1044" d="M17 35h18v4H17z"/>'),pic:'images/poster-design.svg',d:'Posters and posts, made fast. I work on core Android features.',s:'Kotlin, Compose, MVVM',l:P+'com.adobe.spark.post',b:'Open on Google Play'},
+ {n:'Amala',r:'amala-earth-app',t:'Amala Earth',pic:'images/amala-earth.svg',i:'<img src="images/logo-amala-earth.png" alt="" width="50" height="50">',d:'Shopping for sustainable fashion, decor and food.',s:'Flutter, Shopify, Firebase',l:P+'com.amala.earth',b:'Open on Google Play'},
+ {n:'Desi Bills',t:'Desi Bills',pic:'images/desi-bills.svg',i:'<img src="images/icon-desi-bills.png" alt="" width="50" height="50">',d:'Bills in the desi format, made for older people that new apps usually forget.',s:'My own project',l:H+'DesiBillsApp',b:'See the code'},
+ {n:'Highway',t:'Highway Raja',i:ic('#1f8a8c','<path fill="#2d2b38" d="M18 0h16l12 52H6z"/><path fill="#ffc53a" d="M25 4h2l1 10h-4zM24 20h4l1 12h-6zM23 38h6l1 12h-8z"/>'),pic:G+'highway.gif',d:'Race from Jaipur to Delhi. 5 cities, 10 levels, 5 cars.',g:'highway'},
+ {n:'Kabadi',t:'Kabadi Raja',i:ic('#4a2378','<path fill="#ffc53a" d="M8 20h30l-3 15H13z"/><circle cx="17" cy="40" r="4" fill="#fff"/><circle cx="32" cy="40" r="4" fill="#fff"/><path stroke="#fff" stroke-width="3" d="M37 20l7-9" fill="none"/><path fill="#7fd0d8" d="M14 11h9v9h-9z"/><path fill="#ff8a5c" d="M25 14h8v6h-8z"/>'),pic:G+'kabadi.gif',d:'Buy scrap, sell it to factories, grow from a jhola to a truck.',g:'kabadi'},
+ {n:'Mummy',t:'Mummy Aa Gayi!',i:ic('#7d1044','<circle cx="26" cy="27" r="14" fill="#c98a5a"/><path fill="#1b1424" d="M11 26q0-18 15-18t15 18q-7-9-15-9t-15 9z"/><circle cx="26" cy="19" r="2.500" fill="#ff3b3b"/><path stroke="#1b1424" stroke-width="2.500" d="M17 24l6 3M35 24l-6 3M21 35q5-4 10 0" fill="none"/>'),pic:G+'mummy.gif',d:'Watch reels in secret. Hide the phone before Mummy opens the door.',g:'mummy'},
+ {n:'Dhaayn',t:'Dhaayn Dhaayn!',i:ic('#e8542f','<path fill="#ffc53a" d="M26 5l5 12 13-5-6 12 10 7-13 2 1 14-10-9-10 9 1-14-13-2 10-7-6-12 13 5z"/><circle cx="26" cy="26" r="5" fill="#fff"/>'),pic:G+'dhaayn.gif',d:'A filmy gun fight. 5 levels, 5 bosses, one chaiwala to save.',g:'dhaayn'},
+ {n:'Grocery',t:'Grocery Shop',pic:'images/grocery.jpg',i:'<img src="images/icon-grocery.png" alt="" width="50" height="50">',d:'A clean grocery store app: categories, recent visits, best discounts.',s:'Java, XML',l:H+'GroceryShopApp',b:'See the code'},
+ {n:'Fitness',t:'Activity Tracker',pic:'images/activity.jpg',i:'<img src="images/icon-activity.png" alt="" width="50" height="50">',d:'Plan your exercises and track the time you spend on them.',s:'Java, XML, SQLite',l:H+'ActivityTrackerApp',b:'See the code'},
+ {n:'Chatbot',t:'Chat Builder',pic:'images/chat-builder.gif',i:ic('#2f8f86','<path fill="#fff" d="M8 11h28v18H18l-7 7v-7H8z"/><path fill="#ffc53a" d="M22 24h22v14h-3v6l-6-6H22z"/>'),d:'Drag and drop blocks to build a WhatsApp chatbot.',s:'Node.js, Socket.io, Express',l:H+'ChatBuilder',b:'See the code'},
+ {n:'Arduino',t:'Home Automation',pic:'images/home-automation.jpg',i:ic('#3a2a6e','<path fill="#ffc53a" d="M26 7a14 14 0 0 0-8 25v5h16v-5a14 14 0 0 0-8-25z"/><path fill="#fff" d="M19 39h14v3H19zM21 44h10v3H21z"/>'),d:'Switch lights and fans from a phone, with an Arduino Uno and Bluetooth.',s:'C, C++, Arduino',l:H+'HomeAutomationSystem',b:'See the code'},
+ {n:'Weather',t:'Weather',pic:'images/weather.jpg',i:ic('#4a9ff5','<circle cx="20" cy="20" r="8" fill="#ffc53a"/><path fill="#fff" d="M16 38a8 8 0 0 1 2-15 10 10 0 0 1 18 2 7 7 0 0 1 0 13z"/>'),d:'Live weather and a 7 day forecast.',s:'Flutter, Dart, SQLite',l:H+'weatherApp',b:'See the code'}
+];
+var X=[['YouTube','https://www.youtube.com/channel/UCWkTxS43fy4xwdzI867aN_g',ic('#e02020','<path fill="#fff" d="M20 16l16 10-16 10z"/>')],['Resume','doc/RohitGuptaResume.pdf',ic('#fff','<path fill="#7d1044" d="M14 9h16l8 8v26H14z"/><path fill="#ffc53a" d="M19 23h14v3H19zM19 29h14v3H19zM19 35h9v3h-9z"/>')],['Instagram','https://instagram.com/RohitGta77',ic('#c2307a','<rect x="13" y="13" width="26" height="26" rx="8" fill="none" stroke="#fff" stroke-width="3.500"/><circle cx="26" cy="26" r="6" fill="none" stroke="#fff" stroke-width="3.500"/>')]];
+var D=[['Mail','mailto:rohitgta77@gmail.com',ic('#fff','<path fill="#d81e5b" d="M8 14h36v24H8z"/><path fill="none" stroke="#fff" stroke-width="3" d="M9 15l17 13 17-13"/>')],['LinkedIn','https://www.linkedin.com/in/rohitgta77/',ic('#14507e','<circle cx="16" cy="15" r="4" fill="#fff"/><path fill="#fff" d="M13 22h6v18h-6zM23 22h6v3q3-4 7-4 6 0 6 8v11h-6V30q0-4-3-4-4 0-4 5v9h-6z"/>')],['GitHub','https://github.com/Rohitgta77',ic('#1b1424','<path stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M18 16L8 26l10 10M34 16l10 10-10 10M29 12l-6 28"/>')],['Horn','#',ic('#ffc53a','<path fill="#7d1044" d="M8 21h10l16-10v30L18 31H8z"/><path stroke="#7d1044" stroke-width="4" stroke-linecap="round" fill="none" d="M39 20q4 6 0 12"/>')]];
+$('apps').innerHTML=A.map(function(a,k){return '<button class="app" data-k="'+k+'">'+a.i+a.n+'</button>'}).join('')+X.map(link).join('');
+function link(d){return d[1]==='#'?'<button class="app" data-horn>'+d[2]+d[0]+'</button>':'<a class="app" href="'+d[1]+'">'+d[2]+d[0]+'</a>'}
+$('dock').innerHTML=D.map(link).join('');
 
-<!-- javascript js -->	
-<script src="js/jquery.js"></script>
-<script src="js/bootstrap.min.js"></script>	
-<script src="js/jquery.backstretch.min.js"></script>
-<script src="js/custom.js"></script>
+var scr=$('screen'),open=$('open'),home=$('home'),last=null;
+function show(k){
+ var a=A[k], wide=innerWidth>900;
+ last=$('apps').children[k];
+ open.innerHTML='<div class="pic" style="background:#33246b">'+'<img src="'+a.pic+'" alt="">'+'</div><div class="txt"><h3>'+a.t+'</h3>'+a.d+(a.s?'<small>'+a.s+'</small>':'')+'</div><div class="do">'+
+  (a.g?(wide?'<button class="btn" data-play="'+a.g+'">Play on this phone</button><a class="btn line" href="'+G+a.g+'.html">Play full screen</a>':'<a class="btn" href="'+G+a.g+'.html">Play now</a>')
+      :'<a class="btn" href="'+a.l+'">'+a.b+'</a>'+(a.r?'<a class="btn line" href="'+H+a.r+'">What I did</a>':''))+'</div>';
+ open.hidden=false; home.inert=true; scr.className='screen in';
+ open.querySelector('.btn').focus({preventScroll:true});
+}
+function goHome(){var f=scr.querySelector('.play'); if(f)f.remove(); open.hidden=true; home.inert=false; scr.className='screen'; if(last)last.focus({preventScroll:true}); last=null}
+scr.addEventListener('click',function(e){
+ var b=e.target.closest('[data-k],[data-play],[data-horn]'); if(!b)return;
+ if(b.dataset.k)show(+b.dataset.k);
+ else if(b.dataset.play){var p=document.createElement('div');p.className='play';p.innerHTML='<iframe title="Game" src="'+G+b.dataset.play+'.html" allow="autoplay"></iframe>';scr.appendChild(p);scr.className='screen in playing'}
+ else honk();
+});
+$('back').onclick=goHome;
+scr.addEventListener('keydown',function(e){if(e.key==='Escape')goHome()});
+/* the finger goes from app to app; the first real tap or key press ends it */
+var fin=$('finger'),turn=0,demo;
+function aim(){
+ var a=$('apps').children[[4,0,6,8,5][turn++%5]],i=a.firstElementChild.getBoundingClientRect(),s=scr.getBoundingClientRect();
+ fin.hidden=false;fin.style.transform='translate('+(i.left-s.left+i.width/2-20)+'px,'+(i.top-s.top+i.height/2-2)+'px)';
+ if(calm)return;
+ setTimeout(function(){if(fin){fin.classList.add('down');a.classList.add('hit')}},850);
+ setTimeout(function(){a.classList.remove('hit');if(fin)fin.classList.remove('down')},1250);
+}
+function endDemo(){if(!fin)return;clearInterval(demo);fin.remove();fin=null}
+fin.style.transform='translate(150px,420px)';setTimeout(function(){if(fin)aim()},700);if(!calm)demo=setInterval(aim,2000);
+scr.addEventListener('pointerdown',endDemo,true);scr.addEventListener('click',endDemo,true);
 
+function tick(){var d=new Date();$('clock').textContent=(d.getHours()%12||12)+':'+('0'+d.getMinutes()).slice(-2)}
+tick();setInterval(tick,20000);
+
+/* horn: pee pee pooon */
+var ac;
+function honk(){
+ try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume();
+ [[0,.12],[.18,.12],[.36,.6]].forEach(function(n){[415,523].forEach(function(f){var o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+n[0];o.type='sawtooth';o.frequency.value=f;g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(.09,t+.015);g.gain.setValueAtTime(.09,t+n[1]);g.gain.linearRampToValueAtTime(.0001,t+n[1]+.05);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+n[1]+.08)})})}catch(e){}
+ $('truck').classList.add('beep');clearTimeout(honk.t);honk.t=setTimeout(function(){$('truck').classList.remove('beep')},1000);
+}
+$('horn').onclick=honk;
+
+/* GIFs load only when they are close to the screen */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;io.unobserve(e.target);e.target.onload=function(){this.className='on'};e.target.src=e.target.dataset.src})},{rootMargin:'300px'});
+document.querySelectorAll('[data-src]').forEach(function(i){io.observe(i)});
+
+/* the drive */
+if(!calm){
+ document.documentElement.classList.add('drive');
+ var road=$('road'),stops=$('stops'),skies=document.querySelectorAll('.sky'),L=stops.children,N=L.length-1,now=-1,busy=false;
+ [].forEach.call(L,function(s,i){s.style.left=i*100+'vw'});
+ $('jump').innerHTML=['2019','2020','2022','2024'].map(function(y,i){return '<button data-i="'+i+'">'+y+'</button>'}).join('');
+ var span=function(){return road.offsetHeight-road.querySelector('.view').offsetHeight};
+ $('jump').onclick=function(e){var b=e.target.closest('button');if(b)scrollTo({top:road.offsetTop-58+span()*b.dataset.i/N})};
+ var draw=function(){busy=false;
+  var p=Math.max(0,Math.min(1,(scrollY-road.offsetTop+58)/span()))*N,i=Math.min(N-1,Math.floor(p)),t=Math.max(0,Math.min(1,(p-i-.22)/.56)); /* waits at each stop so it can be read */
+  var x=(i+t*t*(3-2*t))*innerWidth;
+  stops.style.transform='translate3d('+-x+'px,0,0)';$('tar').style.setProperty('--x',-x+'px');$('car').style.setProperty('--r',x/1.100+'deg');
+  var c=Math.round(p);if(c!==now){now=c;skies.forEach(function(s,k){s.classList.toggle('on',k===c)});[].forEach.call($('jump').children,function(b,k){b.setAttribute('aria-current',k===c)})}
+ };
+ var ask=function(){if(!busy){busy=true;requestAnimationFrame(draw)}};
+ addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);draw();
+}
+})();
+</script>
+<script data-goatcounter="https://rohitgta77.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
