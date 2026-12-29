@@ -64,36 +64,51 @@ h1{font-size:clamp(64px,12.500vw,184px);line-height:.82;letter-spacing:-.03em;co
 .app{display:block;width:100%;text-align:center;font-size:12.500px;line-height:1.2;text-decoration:none;color:#fff}
 .app svg,.app>img{width:50px;height:50px;margin:0 auto 4px;border-radius:15px;transition:transform .15s}
 .app:hover>*{transform:scale(1.08)}.app:active>*,.app.hit>*{transform:scale(.84)}
-.dock{position:absolute;left:12px;right:12px;bottom:24px;padding:11px 6px 9px;border-radius:24px;background:rgba(255,255,255,.18)}
+.dock{position:absolute;left:12px;right:12px;bottom:50px;padding:11px 6px 9px;border-radius:24px;background:rgba(255,255,255,.18)}
 /* a finger shows that the phone works, until the visitor taps */
 .finger{position:absolute;z-index:5;left:0;top:0;width:58px;pointer-events:none;transition:transform .7s cubic-bezier(.4,0,.2,1);filter:drop-shadow(0 4px 5px rgba(20,0,30,.45))}
 .finger svg{transform-origin:20px 6px;transition:transform .15s}.finger.down svg{transform:scale(.86)}
 .finger::before{content:"";position:absolute;left:-14px;top:-20px;width:62px;height:62px;border-radius:50%;border:5px solid var(--gold);opacity:0;transform:scale(.3)}
 .finger.down::before{animation:ring .6s ease-out}
 @keyframes ring{0%{opacity:1;transform:scale(.3)}100%{opacity:0;transform:scale(1.25)}}
-.gest{position:absolute;z-index:6;left:50%;bottom:0;width:150px;height:22px;margin-left:-75px}
-.gest::after{content:"";position:absolute;left:30px;right:30px;top:9px;height:5px;border-radius:3px;background:currentColor}
-.open{position:absolute;inset:0;z-index:2;background:var(--paper);color:var(--ink);padding-top:36px;display:flex;flex-direction:column;animation:open .22s ease-out}
+.open{position:absolute;inset:0;z-index:2;background:var(--paper);color:var(--ink);padding:78px 0 44px;display:flex;flex-direction:column;animation:open .22s ease-out}
 .open[hidden]{display:none}
 @keyframes open{from{transform:scale(.6);opacity:0;border-radius:60px}}
 .pic{height:190px;overflow:hidden;display:grid;place-items:center}
 .pic img{width:100%;height:100%;object-fit:cover}.pic svg{width:104px;height:104px;border-radius:28px}
 .txt{padding:18px 18px 0;font-size:16px;line-height:1.5}
 .txt h3{font-size:27px;margin-bottom:6px}.txt small{display:block;margin-top:8px;font-size:14px;color:#6a4557}
-.do{margin-top:auto;padding:0 18px 64px;display:grid;gap:9px}
+.do{margin-top:auto;padding:0 18px 16px;display:grid;gap:9px}
 .do .btn{justify-content:center;min-height:46px;font-size:18px}
-.screen.in .bar{color:var(--ink)}.screen.in .gest{color:var(--ink)}
-.play{position:absolute;inset:0 0 50px;overflow:hidden;z-index:4;background:#120b22}
-.play iframe{border:0;width:384px;height:744px;transform:scale(.75);transform-origin:0 0}
-.screen.playing .bar{visibility:hidden}
+.screen.in .bar{color:var(--ink)}
+.play{position:absolute;inset:78px 0 44px;overflow:hidden;z-index:4;background:#120b22}
+.play iframe{border:0;width:384px;height:648px;transform:scale(.75);transform-origin:0 0}
 
-/* back button: replaces the thin home line while an app or game is open */
-.back{display:none}
-.screen.in .gest{display:none}
-.screen.in .back{display:flex;align-items:center;justify-content:center;gap:8px;position:absolute;z-index:6;left:0;right:0;bottom:0;height:50px;width:100%;font:600 18px/1 "Baloo 2",sans-serif;background:#120b22;color:#fff}
-.screen.in .back:focus-visible{outline-offset:-6px}
-.back:hover{color:var(--gold)}.back svg{width:20px;height:20px}
-
+/* top of an open app: back arrow and name, as in a real Android app */
+.top{display:none;position:absolute;z-index:3;left:0;right:0;top:32px;height:46px;align-items:center;color:var(--ink)}
+.screen.in .top{display:flex}
+.top button{flex:none;width:52px;height:46px;display:grid;place-items:center}
+.top b{font:700 19px/1.2 "Baloo 2",sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:14px}
+/* navigation bar: back, home, recent */
+.nav{position:absolute;z-index:6;left:0;right:0;bottom:0;height:44px;padding:0 26px;display:grid;grid-template-columns:repeat(3,1fr);color:#fff}
+.nav button{display:grid;place-items:center}
+.nav svg,.top svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;transition:transform .12s}
+.nav button:active svg,.top button:active svg{transform:scale(.75)}
+.nav button:focus-visible,.top button:focus-visible{outline-offset:-5px}
+.screen.in .nav{background:var(--paper);color:var(--ink)}
+.screen.playing .nav{background:#120b22;color:#fff}
+.screen.recent .nav{background:none;color:#fff}.screen.recent .bar{color:#fff}
+.rec{position:absolute;inset:0;z-index:2;padding:54px 0 56px;background:#1c1240;color:#fff;display:flex;flex-direction:column;animation:open .22s ease-out}
+.rec[hidden]{display:none}
+.rec>b{font:700 22px/1.2 "Baloo 2",sans-serif;padding:0 20px}
+.rec>p{margin:auto;padding:0 30px;text-align:center;font-size:16px;line-height:1.45}
+.pile{flex:1;min-height:0;display:flex;gap:14px;align-items:center;overflow-x:auto;scrollbar-width:none;padding:0 20px;scroll-snap-type:x proximity}
+.pile button{flex:none;width:190px;height:330px;border-radius:22px;overflow:hidden;background:var(--paper);color:var(--ink);text-align:left;display:flex;flex-direction:column;scroll-snap-align:center}
+.pile button>span{display:flex;gap:10px;align-items:center;padding:12px;font:600 17px/1.2 "Baloo 2",sans-serif}
+.pile span svg,.pile span img{width:34px;height:34px;border-radius:10px;flex:none}
+.pile button>img{flex:1;min-height:0;width:100%;object-fit:cover}
+.pile button:focus-visible{outline-offset:-5px}
+.wipe{align-self:center;min-height:44px;padding:0 22px;border-radius:22px;background:rgba(255,255,255,.18);font:600 16px/1 "Baloo 2",sans-serif;color:#fff}
 /* work */
 .note{font-size:15px;color:#7a4d63;margin-top:20px}
 .own{margin-top:clamp(70px,9vw,120px)}
@@ -102,6 +117,7 @@ h1{font-size:clamp(64px,12.500vw,184px);line-height:.82;letter-spacing:-.03em;co
 .chat{position:relative}.chat img{position:absolute;left:0;bottom:0;height:108%;object-position:0 50%}
 .more{margin-top:36px;display:grid;grid-template-columns:repeat(3,1fr);gap:30px clamp(24px,4vw,60px)}
 .job .pica img{object-position:0 50%}
+.mini{display:inline-block;width:32px;height:32px;border-radius:8px;vertical-align:-7px;margin-right:9px}
 .more .ln{margin-top:6px}.ln a{display:inline-block;padding:8px 0;margin-right:22px;font-weight:600;text-decoration-color:var(--red);text-decoration-thickness:3px;text-underline-offset:5px}
 .more h3{font-size:24px;margin-bottom:6px}.more p{font-size:17px;line-height:1.5}
 
@@ -220,8 +236,9 @@ nav{gap:17px}nav a:first-child{display:none}nav{justify-content:space-between}
       </div>
       <div class="open" id="open" role="region" aria-label="Open app" hidden></div>
       <div class="finger" id="finger" aria-hidden="true" hidden><svg viewBox="0 0 58 72"><path fill="#ffe0bd" stroke="#2b0a1c" stroke-width="3" stroke-linejoin="round" d="M14 11q0-8 7-8t7 8v21q3-4 8-3 4 1 5 5 4-3 8 0 3 2 3 6v14q0 16-16 16h-8q-8 0-12-7L4 47q-3-6 2-8 4-2 8 3z"/></svg></div>
-      <button class="gest" id="back" aria-label="Phone home screen"></button>
-      <button class="back" id="back2"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M17 10H4M9 4l-6 6 6 6"/></svg>Back</button>
+      <div class="top"><button id="up" aria-label="Back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4M11 5l-7 7 7 7"/></svg></button><b id="name"></b></div>
+      <div class="rec" id="rec" role="region" aria-label="Recent apps" hidden></div>
+      <div class="nav"><button id="back" aria-label="Back" title="Back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 4v16L5 12z"/></svg></button><button id="toHome" aria-label="Home" title="Home"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/></svg></button><button id="recent" aria-label="Recent apps" title="Recent apps"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2.5"/></svg></button></div>
     </div></div>
   </div>
 </section>
@@ -231,10 +248,10 @@ nav{gap:17px}nav a:first-child{display:none}nav{justify-content:space-between}
   <div class="more">
     <div class="job"><a href="https://github.com/Rohitgta77/photoshop-android-work"><span class="pica"><img src="images/photo-editing.svg" alt="Drawing: A dull photo turns bright as the sliders move" loading="lazy"></span><h3>Adobe Photoshop for Android</h3></a><p>I build UI in Jetpack Compose and make real-time editing smoother.</p><p class="ln"><a href="https://play.google.com/store/apps/details?id=com.adobe.photoshop.retail" aria-label="Adobe Photoshop for Android on Google Play">Google Play</a><a href="https://github.com/Rohitgta77/photoshop-android-work" aria-label="What I did on Adobe Photoshop for Android">What I did</a></p></div>
     <div class="job"><a href="https://github.com/Rohitgta77/express-android-work"><span class="pica"><img src="images/poster-design.svg" alt="Drawing: Shapes and words land on a page and make a poster" loading="lazy"></span><h3>Adobe Express for Android</h3></a><p>Core Android features for making posters and posts quickly.</p><p class="ln"><a href="https://play.google.com/store/apps/details?id=com.adobe.spark.post" aria-label="Adobe Express for Android on Google Play">Google Play</a><a href="https://github.com/Rohitgta77/express-android-work" aria-label="What I did on Adobe Express for Android">What I did</a></p></div>
-    <div class="job"><a href="https://github.com/Rohitgta77/amala-earth-app"><span class="pica"><img src="images/amala-earth.svg" alt="Drawing: A shelf of sustainable things" loading="lazy"></span><h3>Amala Earth</h3></a><p>Shopping app for sustainable fashion, home decor and food. Flutter.</p><p class="ln"><a href="https://play.google.com/store/apps/details?id=com.amala.earth" aria-label="Amala Earth on Google Play">Google Play</a><a href="https://github.com/Rohitgta77/amala-earth-app" aria-label="What I did on Amala Earth">What I did</a></p></div>
+    <div class="job"><a href="https://github.com/Rohitgta77/amala-earth-app"><span class="pica"><img src="images/amala-earth.svg" alt="Drawing: A shelf of sustainable things" loading="lazy"></span><h3><img class="mini" src="images/logo-amala-earth.png" alt="" width="32" height="32">Amala Earth</h3></a><p>Shopping app for sustainable fashion, home decor and food. Flutter.</p><p class="ln"><a href="https://play.google.com/store/apps/details?id=com.amala.earth" aria-label="Amala Earth on Google Play">Google Play</a><a href="https://github.com/Rohitgta77/amala-earth-app" aria-label="What I did on Amala Earth">What I did</a></p></div>
     <a href="https://github.com/Rohitgta77/snap-pe-app"><span class="pica"><img src="images/snap-pe.svg" alt="Drawing: new orders on a phone and a delivery scooter" loading="lazy"></span><h3>Snap Pe</h3><p>Shops see their orders, delivery people see what to deliver. Flutter and Firebase.</p></a>
     <a href="https://github.com/Rohitgta77/live-agent-app"><span class="pica"><img src="images/live-agent.svg" alt="Drawing: a chat with a customer" loading="lazy"></span><h3>Live Agent</h3><p>One shop, many people answering customer chats together. Android and Socket.io.</p></a>
-    <a href="https://github.com/Rohitgta77/mygstcafe-work"><span class="pica"><img src="images/mygstcafe.svg" alt="Drawing: a GST return being filed" loading="lazy"></span><h3>MyGSTcafe</h3><p>GST software to upload invoices and file returns. ASP.NET and SQL Server.</p></a>
+    <a href="https://github.com/Rohitgta77/mygstcafe-work"><span class="pica"><img src="images/mygstcafe.svg" alt="Drawing: a GST return being filed" loading="lazy"></span><h3><img class="mini" src="images/logo-mygstcafe.png" alt="" width="32" height="32">MyGSTcafe</h3><p>GST software to upload invoices and file returns. ASP.NET and SQL Server.</p></a>
   </div>
   <p class="note">These pictures are my own drawings, not screens from the apps.</p>
 
@@ -358,21 +375,39 @@ var scr=$('screen'),open=$('open'),home=$('home'),last=null;
 function show(k){
  var a=A[k], wide=innerWidth>900;
  last=$('apps').children[k];
- open.innerHTML='<div class="pic" style="background:#33246b">'+'<img src="'+a.pic+'" alt="">'+'</div><div class="txt"><h3>'+a.t+'</h3>'+a.d+(a.s?'<small>'+a.s+'</small>':'')+'</div><div class="do">'+
+ open.innerHTML='<div class="pic" style="background:#33246b">'+'<img src="'+a.pic+'" alt="">'+'</div><div class="txt">'+a.d+(a.s?'<small>'+a.s+'</small>':'')+'</div><div class="do">'+
   (a.g?(wide?'<button class="btn" data-play="'+a.g+'">Play on this phone</button><a class="btn line" href="'+G+a.g+'.html">Play full screen</a>':'<a class="btn" href="'+G+a.g+'.html">Play now</a>')
       :'<a class="btn" href="'+a.l+'">'+a.b+'</a>'+(a.r?'<a class="btn line" href="'+H+a.r+'">What I did</a>':''))+'</div>';
- open.hidden=false; home.inert=true; scr.className='screen in';
+ $('name').textContent=a.t; open.setAttribute('aria-label',a.t);
+ used=[k].concat(used.filter(function(u){return u!==k}));
+ open.hidden=false; closeRec();
  open.querySelector('.btn').focus({preventScroll:true});
 }
-function goHome(){var f=scr.querySelector('.play'); if(f)f.remove(); open.hidden=true; home.inert=false; scr.className='screen'; if(last)last.focus({preventScroll:true}); last=null}
+var rec=$('rec'),used=[];
+function stopGame(){var f=scr.querySelector('.play');if(f)f.remove();return !!f}
+function closeRec(){rec.hidden=true;open.inert=false;home.inert=!open.hidden;scr.className=open.hidden?'screen':'screen in'}
+function goHome(){stopGame();open.hidden=true;closeRec();if(last)last.focus({preventScroll:true});last=null}
+/* one step back: recent apps, then game, then app, then home */
+function goBack(){
+ if(!rec.hidden)closeRec();
+ else if(stopGame()){closeRec();open.querySelector('.btn').focus({preventScroll:true})}
+ else if(!open.hidden)goHome();
+}
+function drawRec(){
+ rec.innerHTML='<b>Recent apps</b>'+(used.length?'<div class="pile">'+used.map(function(k){var a=A[k];return '<button data-k="'+k+'"><span>'+a.i+a.n+'</span><img src="'+a.pic+'" alt=""></button>'}).join('')+'</div><button class="wipe" data-wipe>Clear all</button>':'<p>No recent apps. Go home and open one.</p>');
+}
+function showRec(){
+ if(!rec.hidden)return closeRec();
+ stopGame();drawRec();rec.hidden=false;home.inert=open.inert=true;scr.className='screen recent';
+}
 scr.addEventListener('click',function(e){
- var b=e.target.closest('[data-k],[data-play],[data-horn]'); if(!b)return;
+ var b=e.target.closest('[data-k],[data-play],[data-horn],[data-wipe]'); if(!b)return;
  if(b.dataset.k)show(+b.dataset.k);
+ else if('wipe' in b.dataset){used=[];stopGame();open.hidden=true;last=null;drawRec()}
  else if(b.dataset.play){var p=document.createElement('div');p.className='play';p.innerHTML='<iframe title="Game" src="'+G+b.dataset.play+'.html" allow="autoplay"></iframe>';scr.appendChild(p);scr.className='screen in playing'}
  else honk();
 });
-$('back').onclick=goHome;
-$('back2').onclick=function(){var f=scr.querySelector('.play');if(f){f.remove();scr.className='screen in';open.querySelector('.btn').focus({preventScroll:true})}else goHome()};
+$('back').onclick=$('up').onclick=goBack;$('toHome').onclick=goHome;$('recent').onclick=showRec;
 scr.addEventListener('keydown',function(e){if(e.key==='Escape')goHome()});
 /* the finger goes from app to app; the first real tap or key press ends it */
 var fin=$('finger'),turn=0,demo;
